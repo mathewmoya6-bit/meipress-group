@@ -2,6 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /admin
 Disallow: /admin-login
-Disallow: /login
-Disallow: /register
 Sitemap: https://meipressgroup.com/sitemap.xml
